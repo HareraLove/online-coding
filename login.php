@@ -27,7 +27,7 @@ if(mysqli_num_rows($result) == 1){
     <div class="container">
         <div class="form-ui">
             <h1>Login Form</h1>
-            <p class="subtitle">Welcome to Smart DooR App</p>
+            <p class="subtitle">Welcome to Smart DooR Application</p>
             <form method="POST" action="#">
                 
                 <label>Email Adress</label>
